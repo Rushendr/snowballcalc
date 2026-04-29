@@ -1,0 +1,25 @@
+{
+  "overview": "A Debt Snowball Calculator that helps users plan and visualize their path to becoming debt-free using the snowball or avalanche repayment methodology, with interactive charts, amortization tables, and a prominent Freedom Date display.",
+  "features": [
+    "Snowball & Avalanche repayment strategies with accurate monthly interest compounding",
+    "Dynamic debt list with drag-and-drop reordering using dnd-kit",
+    "Freedom Date display with interest savings comparison",
+    "Burn-down and stacked bar charts via Recharts",
+    "Month-by-month amortization table",
+    "One-time windfall payments",
+    "localStorage persistence",
+    "Top and bottom advertisement banners",
+    "Navigation menu in header and sticky footer"
+  ],
+  "category": "finance",
+  "tags": [
+    "debt",
+    "finance",
+    "calculator",
+    "snowball",
+    "avalanche",
+    "recharts",
+    "dnd-kit"
+  ],
+  "last_updated": "2026-04-29T08:21:26.022Z"
+}
